@@ -1,6 +1,12 @@
+<img src="profile.jpg" alt="Mahmoud Khalid Mubarak" width="160" align="right" />
+
 # Mahmoud Khalid Mubarak
 
-IT support engineer with a Computer Science degree and hands-on experience in Windows Server, Active Directory, networking and Microsoft 365. Currently looking for IT support, sysadmin or junior network engineering work.
+**IT support · data analysis · front-end development**
+
+I work across IT support, data analysis, data entry and front-end development. Day to day that means Windows Server, Active Directory, networking and Microsoft 365; Excel and Power BI when the work is reporting; and React on the projects below. Currently looking for IT support, sysadmin or junior network engineering work.
+
+AI is part of my daily work: I use it in data analysis and for building tools, and AI is part of the IT field itself.
 
 - **IT Engineer, Khairat Al-Bilad** (Jul 2025 - Jan 2026): Active Directory users and permissions, DNS/DHCP, static IPs, printers and switches, server and network stability, remote support over RDP and AnyDesk.
 - **IT Support Specialist, AL-Hana Group** (Jan 2025 - May 2025): device preparation and OS installs, hardware, software and connectivity troubleshooting, enterprise system and network upgrades.
@@ -9,7 +15,7 @@ IT support engineer with a Computer Science degree and hands-on experience in Wi
 
 ## Stack
 
-`Windows Server 2016/2019` `Active Directory & Group Policy` `DNS / DHCP` `TCP/IP, VLANs, routing & switching` `Microsoft 365 / Exchange Online` `VMware ESXi` `Laravel` `React` `MySQL`
+`Windows Server 2016/2019` `Active Directory & Group Policy` `DNS / DHCP` `TCP/IP, VLANs, routing & switching` `Microsoft 365 / Exchange Online` `VMware ESXi` `Excel / Power BI` `Laravel` `React` `MySQL`
 
 ## Projects
 
@@ -23,3 +29,4 @@ IT support engineer with a Computer Science degree and hands-on experience in Wi
 
 - Portfolio: [eng-mubarak-portfolio.vercel.app](https://eng-mubarak-portfolio.vercel.app/)
 - Email: mahmoud.khalid.mubarak@gmail.com
+- Phone: +966 53 094 3573
