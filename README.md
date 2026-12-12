@@ -4,7 +4,7 @@
 
 <h1 align="center">Mahmoud Khalid Mubarak</h1>
 
-<p align="center"><b>IT support · data analysis · front-end development</b></p>
+<p align="center"><b>IT support · data analysis · front-end development · AI</b></p>
 
 I work across IT support, data analysis, data entry and front-end development. Day to day that means Windows Server, Active Directory, networking and Microsoft 365; Excel and Power BI when the work is reporting; and React on the projects below. Currently looking for IT support, sysadmin or junior network engineering work.
 
