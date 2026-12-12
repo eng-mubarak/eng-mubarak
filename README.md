@@ -21,11 +21,23 @@ AI is part of my daily work: I use it in data analysis and for building tools, a
 
 ## Projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [electrical-supplies-pos](https://github.com/eng-mubarak/electrical-supplies-pos) | Point-of-sale and inventory system for an electrical supplies store: role-based access for admin, manager and cashier, live product search, printable invoices, automatic stock tracking and 9 business reports, in a fully RTL Arabic interface. | Laravel 12 API, React, MySQL |
-| [it-support-ticketing-system](https://github.com/eng-mubarak/it-support-ticketing-system) | Ticketing system for IT support workflows: full ticket lifecycle with priorities, in-ticket chat between employees and IT, and an admin dashboard with live statistics and filtering. The API is complete; the demo front end runs on seeded local data. | Laravel 12 API, React 19, MySQL |
-| [saudi-delivery-bi](https://github.com/eng-mubarak/saudi-delivery-bi) | Data model for a last-mile delivery company: an 18-sheet Excel workbook with 12 linked tables, a Power BI build spec with DAX measures, and a self-contained HTML dashboard preview. Demo data. | Excel, Power BI |
+**[electrical-supplies-pos](https://github.com/eng-mubarak/electrical-supplies-pos)**
+
+Point-of-sale and inventory system for an electrical supplies store: role-based access for admin, manager and cashier, live product search, printable invoices, automatic stock tracking and 9 business reports, in a fully RTL Arabic interface.
+
+`Laravel 12 API · React · MySQL`
+
+**[it-support-ticketing-system](https://github.com/eng-mubarak/it-support-ticketing-system)**
+
+Ticketing system for IT support workflows: full ticket lifecycle with priorities, in-ticket chat between employees and IT, and an admin dashboard with live statistics and filtering. The API is complete; the demo front end runs on seeded local data.
+
+`Laravel 12 API · React 19 · MySQL`
+
+**[saudi-delivery-bi](https://github.com/eng-mubarak/saudi-delivery-bi)**
+
+Data model for a last-mile delivery company: an 18-sheet Excel workbook with 12 linked tables, a Power BI build spec with DAX measures, and a self-contained HTML dashboard preview. Demo data.
+
+`Excel · Power BI`
 
 ## Contact
 
