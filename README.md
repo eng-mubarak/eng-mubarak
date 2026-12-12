@@ -1,8 +1,10 @@
-<img src="profile.jpg" alt="Mahmoud Khalid Mubarak" width="160" align="right" />
+<p align="center">
+  <img src="profile.jpg" alt="Mahmoud Khalid Mubarak" width="180" />
+</p>
 
-# Mahmoud Khalid Mubarak
+<h1 align="center">Mahmoud Khalid Mubarak</h1>
 
-**IT support · data analysis · front-end development**
+<p align="center"><b>IT support · data analysis · front-end development</b></p>
 
 I work across IT support, data analysis, data entry and front-end development. Day to day that means Windows Server, Active Directory, networking and Microsoft 365; Excel and Power BI when the work is reporting; and React on the projects below. Currently looking for IT support, sysadmin or junior network engineering work.
 
