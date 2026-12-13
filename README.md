@@ -21,6 +21,12 @@ AI is part of my daily work: I use it in data analysis and for building tools, a
 
 ## Projects
 
+**[ai-invoice-extractor](https://github.com/eng-mubarak/ai-invoice-extractor)**
+
+Turns a photographed tax invoice into a clean Excel sheet: reads the vendor, date, line items and totals from the photo, lets you correct anything it misread, then exports the sheet. Runs in the browser, nothing to install. [Live demo](https://eng-mubarak-invoice.surge.sh)
+
+`JavaScript · OCR · Excel export`
+
 **[electrical-supplies-pos](https://github.com/eng-mubarak/electrical-supplies-pos)**
 
 Point-of-sale and inventory system for an electrical supplies store: role-based access for admin, manager and cashier, live product search, printable invoices, automatic stock tracking and 9 business reports, in a fully RTL Arabic interface.
